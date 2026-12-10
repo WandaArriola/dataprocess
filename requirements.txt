@@ -1,0 +1,10 @@
+# torch solo CPU
+--extra-index-url https://download.pytorch.org/whl/cpu
+google-play-scraper==1.2.7
+google-api-python-client>=2.100
+pandas>=2.2
+duckdb>=1.1
+torch
+transformers
+pysentimiento
+pytest>=8

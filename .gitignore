@@ -1,0 +1,14 @@
+# Credenciales
+.env
+*.env
+ml_tokens.json
+*token*.json
+
+# Python
+__pycache__/
+.venv/
+venv/
+.pytest_cache/
+
+# Datos crudos
+data/raw/

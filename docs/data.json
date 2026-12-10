@@ -1,0 +1,717 @@
+{
+ "generado": "2026-12-09",
+ "categorias": {
+  "tecnologia": {
+   "producto": "Notebook gamer",
+   "busqueda": "notebook gamer argentina"
+  },
+  "hogar": {
+   "producto": "Cafetera eléctrica",
+   "busqueda": "review cafetera"
+  },
+  "cuidado_personal": {
+   "producto": "Protector solar",
+   "busqueda": "protector solar recomendaciones"
+  }
+ },
+ "parametros": {
+  "videos_recientes": 10,
+  "comentarios_por_canal": 50,
+  "min_comentarios": 10,
+  "resenas_por_app": 300,
+  "marketplaces": [
+   "Mercado Libre",
+   "Amazon",
+   "AliExpress",
+   "Temu",
+   "Shein"
+  ],
+  "temas_queja": [
+   "envío y entrega",
+   "reembolso y devolución",
+   "producto y calidad",
+   "cobros y pagos",
+   "atención al cliente",
+   "cuenta y app"
+  ]
+ },
+ "tablas": {
+  "yt_canales": 22,
+  "yt_comentarios": 572,
+  "resenas": 1500,
+  "apps_snapshot": 5
+ },
+ "youtube": {
+  "actualizado": "2026-12-09",
+  "comentarios_analizados": 572,
+  "ranking": [
+   {
+    "categoria": "cuidado_personal",
+    "canal": "dadatina",
+    "canal_id": "UChRe_6hiogR-wLiiybYi5mA",
+    "video_id": "oXt2EOji1jw",
+    "video_titulo": "FAVORITOS DE PROTECTORES SOLARES del 2026! Corporales, faciales, accesibles, costosos, de todito!",
+    "suscriptores": 208000,
+    "vistas_medianas": 22388,
+    "engagement_pct": 4.46,
+    "comentarios": 50,
+    "pct_positivo": 80.0,
+    "pct_negativo": 4.0,
+    "sentimiento_neto": 49.0,
+    "score": 80.0
+   },
+   {
+    "categoria": "cuidado_personal",
+    "canal": "Simon Scarano Dermatologo",
+    "canal_id": "UCfeVAX66RHwDU4tFqv-kN5w",
+    "video_id": "Lq24ft14K9U",
+    "video_titulo": "¿ODIAS el PROTECTOR SOLAR? Mirá esto #shorts",
+    "suscriptores": 2610000,
+    "vistas_medianas": 67478,
+    "engagement_pct": 3.33,
+    "comentarios": 50,
+    "pct_positivo": 38.0,
+    "pct_negativo": 32.0,
+    "sentimiento_neto": 4.0,
+    "score": 70.0
+   },
+   {
+    "categoria": "cuidado_personal",
+    "canal": "TheHackLab",
+    "canal_id": "UCSO_exrZUUO0YRDeBO6l1rw",
+    "video_id": "GSrTkJiMmVM",
+    "video_titulo": "¿Cómo se ve tu piel con y sin protector solar? ¡Increíble revelación!",
+    "suscriptores": 263000,
+    "vistas_medianas": 19038,
+    "engagement_pct": 1.44,
+    "comentarios": 12,
+    "pct_positivo": 0.0,
+    "pct_negativo": 41.7,
+    "sentimiento_neto": -56.0,
+    "score": 0.0
+   },
+   {
+    "categoria": "cuidado_personal",
+    "canal": "Ayelén Suescun - Skincare",
+    "canal_id": "UCxlUfOkzTQVt9pY8LIAiiRg",
+    "video_id": "92QSj79iLfo",
+    "video_titulo": "COMO EVITAR QUE EL PROTECTOR SOLAR TE DEJE LA CARA BLANCA #skincaretips #skincare #skincareroutine",
+    "suscriptores": 101,
+    "vistas_medianas": 1356,
+    "engagement_pct": 0.94,
+    "comentarios": 2,
+    "pct_positivo": 50.0,
+    "pct_negativo": 0.0,
+    "sentimiento_neto": 35.0,
+    "score": null
+   },
+   {
+    "categoria": "cuidado_personal",
+    "canal": "Piel en Sintonía",
+    "canal_id": "UCHvDvRTu9CFEFMiCic8jwJw",
+    "video_id": "GdTN8WGSjEA",
+    "video_titulo": "Protector solar para piel grasa Eucerin  | Piel en Sintonía",
+    "suscriptores": 4890,
+    "vistas_medianas": 1208,
+    "engagement_pct": 0.9,
+    "comentarios": 1,
+    "pct_positivo": 100.0,
+    "pct_negativo": 0.0,
+    "sentimiento_neto": 58.0,
+    "score": null
+   },
+   {
+    "categoria": "cuidado_personal",
+    "canal": "Glowy | Descubrí lo que tu piel necesita",
+    "canal_id": "UC0l1fxkNxtBGIm2Ff27PLHA",
+    "video_id": "FyXUvmP0bGQ",
+    "video_titulo": "El error con el protector solar que arruina tu rutina​ ✨️",
+    "suscriptores": 1190,
+    "vistas_medianas": 122,
+    "engagement_pct": 1.04,
+    "comentarios": 0,
+    "pct_positivo": null,
+    "pct_negativo": null,
+    "sentimiento_neto": null,
+    "score": null
+   },
+   {
+    "categoria": "cuidado_personal",
+    "canal": "BEST® Beauty Experience, Science & Trends",
+    "canal_id": "UCYSTVhX7YJa3IiPQ-4NMp9A",
+    "video_id": "uzaLR-Zr0X8",
+    "video_titulo": "Dra. Andrea Rey \"¿Es lo mismo cualquier protector solar?\" #best2026 #beauty #protectorsolar #piel",
+    "suscriptores": 60,
+    "vistas_medianas": 106,
+    "engagement_pct": 0.4,
+    "comentarios": 0,
+    "pct_positivo": null,
+    "pct_negativo": null,
+    "sentimiento_neto": null,
+    "score": null
+   },
+   {
+    "categoria": "cuidado_personal",
+    "canal": "LO QUE TE VENDEN",
+    "canal_id": "UCiI6VoT9PjHXEXziyodHivg",
+    "video_id": "M127F-saTSw",
+    "video_titulo": "Protectores solares: ¿qué significa realmente FPS 50? | Expediente #003",
+    "suscriptores": 17,
+    "vistas_medianas": 69,
+    "engagement_pct": 2.15,
+    "comentarios": 2,
+    "pct_positivo": 0.0,
+    "pct_negativo": 50.0,
+    "sentimiento_neto": -29.0,
+    "score": null
+   },
+   {
+    "categoria": "hogar",
+    "canal": "Franco Bergola",
+    "canal_id": "UCRdpVABtuBJFGss0LqQ2mIg",
+    "video_id": "qLmb03hOPnA",
+    "video_titulo": "COMPRÉ LA CAFETERA SOÑADA",
+    "suscriptores": 85600,
+    "vistas_medianas": 3131,
+    "engagement_pct": 2.4,
+    "comentarios": 15,
+    "pct_positivo": 53.3,
+    "pct_negativo": 6.7,
+    "sentimiento_neto": 16.0,
+    "score": 85.0
+   },
+   {
+    "categoria": "hogar",
+    "canal": "ana p",
+    "canal_id": "UCft_QnwDsoFwIMtRVO_f5GA",
+    "video_id": "M2VZJvJg2Ko",
+    "video_titulo": "Cafetera Zego café express. #café #cafetera #coffee",
+    "suscriptores": 1430,
+    "vistas_medianas": 729,
+    "engagement_pct": 4.42,
+    "comentarios": 12,
+    "pct_positivo": 16.7,
+    "pct_negativo": 16.7,
+    "sentimiento_neto": -3.0,
+    "score": 50.0
+   },
+   {
+    "categoria": "hogar",
+    "canal": "LosMejores5",
+    "canal_id": "UCVAR0qXgGiG_8BpG7KuKSow",
+    "video_id": "d49zv74ChV8",
+    "video_titulo": "Las 9 MEJORES Cafeteras Express de Mercado Libre 2026 ☕🔥 (Guía Completa)",
+    "suscriptores": 1050,
+    "vistas_medianas": 147,
+    "engagement_pct": 1.14,
+    "comentarios": 16,
+    "pct_positivo": 18.8,
+    "pct_negativo": 31.3,
+    "sentimiento_neto": 9.0,
+    "score": 15.0
+   },
+   {
+    "categoria": "hogar",
+    "canal": "TECNIKA EQUIPAMIENTO",
+    "canal_id": "UCTALfRKAHJi0qmXwAocTr1g",
+    "video_id": "ICwZ8zozfZg",
+    "video_titulo": "Conocé la nueva Saeco Magic M2+ Cafetera Express Automática Profesional",
+    "suscriptores": 3,
+    "vistas_medianas": 373,
+    "engagement_pct": 0.54,
+    "comentarios": 4,
+    "pct_positivo": 0.0,
+    "pct_negativo": 0.0,
+    "sentimiento_neto": 6.0,
+    "score": null
+   },
+   {
+    "categoria": "hogar",
+    "canal": "Compariffy Español",
+    "canal_id": "UCtevRA01K_S_l0Bd17MdNsg",
+    "video_id": "618uHxvwhO8",
+    "video_titulo": "AeroPress Go Plus vs AeroPress Go ☕ ¿Cuál es la MEJOR Cafetera de Viaje? | Análisis y OPINIONES",
+    "suscriptores": 2540,
+    "vistas_medianas": 334,
+    "engagement_pct": 0.66,
+    "comentarios": 6,
+    "pct_positivo": 0.0,
+    "pct_negativo": 16.7,
+    "sentimiento_neto": -19.0,
+    "score": null
+   },
+   {
+    "categoria": "hogar",
+    "canal": "TecnoBreak - Ofertas Tech Express",
+    "canal_id": "UCzzHiTfRyTjlcxh9zfKLdrg",
+    "video_id": "8rReXKRqeoo",
+    "video_titulo": "☕ Las 3 Mejores Cafeteras Espresso en Mercado Libre Argentina - Calidad Precio",
+    "suscriptores": 2570,
+    "vistas_medianas": 212,
+    "engagement_pct": 1.32,
+    "comentarios": 4,
+    "pct_positivo": 50.0,
+    "pct_negativo": 0.0,
+    "sentimiento_neto": 54.0,
+    "score": null
+   },
+   {
+    "categoria": "tecnologia",
+    "canal": "98grados",
+    "canal_id": "UC30ajuhy8cViP2DiM1QLjmg",
+    "video_id": "2rXcq6fXpiM",
+    "video_titulo": "Tuve AMBAS y doy mi VEREDICTO... Laptop Gamer vs MacBook Pro",
+    "suscriptores": 299000,
+    "vistas_medianas": 28096,
+    "engagement_pct": 5.09,
+    "comentarios": 50,
+    "pct_positivo": 64.0,
+    "pct_negativo": 4.0,
+    "sentimiento_neto": 35.0,
+    "score": 76.0
+   },
+   {
+    "categoria": "tecnologia",
+    "canal": "ZixTech",
+    "canal_id": "UC4HZBXfL0M8AfUlf-VOibmA",
+    "video_id": "nI0fSbXCeB8",
+    "video_titulo": "✅ Guía Definitiva de Mejores Laptops/Portátiles 2026 *no clickbait*",
+    "suscriptores": 131000,
+    "vistas_medianas": 154919,
+    "engagement_pct": 2.56,
+    "comentarios": 50,
+    "pct_positivo": 44.0,
+    "pct_negativo": 6.0,
+    "sentimiento_neto": 50.0,
+    "score": 70.0
+   },
+   {
+    "categoria": "tecnologia",
+    "canal": "SupraPixel",
+    "canal_id": "UCwGX2cE21VPBEJ49hcprP9w",
+    "video_id": "l2QwyE77-EA",
+    "video_titulo": "¿Estudiar? ¿Viciar? Las dos. @Lenovo  LOQ Essential. Conseguila en @CompraGamer",
+    "suscriptores": 2290000,
+    "vistas_medianas": 58641,
+    "engagement_pct": 2.99,
+    "comentarios": 50,
+    "pct_positivo": 38.0,
+    "pct_negativo": 24.0,
+    "sentimiento_neto": 26.0,
+    "score": 64.0
+   },
+   {
+    "categoria": "tecnologia",
+    "canal": "GastiMR",
+    "canal_id": "UCg4saRHe-uck-eg8pNS6YwQ",
+    "video_id": "-ss16XzwPCg",
+    "video_titulo": "Compre la Notebook GAMER mas BARATA de Mercado Libre!",
+    "suscriptores": 160000,
+    "vistas_medianas": 7796,
+    "engagement_pct": 3.98,
+    "comentarios": 50,
+    "pct_positivo": 62.0,
+    "pct_negativo": 10.0,
+    "sentimiento_neto": 58.0,
+    "score": 59.0
+   },
+   {
+    "categoria": "tecnologia",
+    "canal": "trevi",
+    "canal_id": "UCVaDnEidT1Th1cGJhG4ypig",
+    "video_id": "QqF_39LeWU0",
+    "video_titulo": "Cual es la mejor tienda de computadoras? #argentina",
+    "suscriptores": 37600,
+    "vistas_medianas": 11475,
+    "engagement_pct": 5.77,
+    "comentarios": 48,
+    "pct_positivo": 16.7,
+    "pct_negativo": 27.1,
+    "sentimiento_neto": -13.0,
+    "score": 51.0
+   },
+   {
+    "categoria": "tecnologia",
+    "canal": "El Hornet",
+    "canal_id": "UCQXyxH0_34ySUctyGHcIQiw",
+    "video_id": "kS0E6rgYYAQ",
+    "video_titulo": "NOTEBOOK GAMER CON RTX 5050: VALE LA PENA EN 2026? Hyperx OMEN 15 review",
+    "suscriptores": 164000,
+    "vistas_medianas": 18932,
+    "engagement_pct": 1.84,
+    "comentarios": 50,
+    "pct_positivo": 24.0,
+    "pct_negativo": 16.0,
+    "sentimiento_neto": 7.0,
+    "score": 31.0
+   },
+   {
+    "categoria": "tecnologia",
+    "canal": "SHUX",
+    "canal_id": "UCt7GNv0mKwyu3SzltispROw",
+    "video_id": "MteNjPVjCiw",
+    "video_titulo": "la pc gamer ya no es lo que era",
+    "suscriptores": 258000,
+    "vistas_medianas": 6087,
+    "engagement_pct": 4.89,
+    "comentarios": 50,
+    "pct_positivo": 22.0,
+    "pct_negativo": 42.0,
+    "sentimiento_neto": -44.0,
+    "score": 27.0
+   },
+   {
+    "categoria": "tecnologia",
+    "canal": "Giuly Cobian",
+    "canal_id": "UCkqcbakfUZ_tRF_12AkSK9A",
+    "video_id": "q_EazMqdBP0",
+    "video_titulo": "¿LA MEJOR NOTEBOOK GAMER DEL MUNDO? | ASUS ROG Strix SCAR 18 RTX 5090",
+    "suscriptores": 283000,
+    "vistas_medianas": 3019,
+    "engagement_pct": 2.98,
+    "comentarios": 50,
+    "pct_positivo": 34.0,
+    "pct_negativo": 20.0,
+    "sentimiento_neto": 8.0,
+    "score": 21.0
+   }
+  ]
+ },
+ "marketplaces": {
+  "actualizado": "2026-12-08",
+  "resenas_totales": 1500,
+  "reputacion": [
+   {
+    "app": "Shein",
+    "nota_historica": 4.84,
+    "calificaciones": 13826647,
+    "instalaciones": 1046544086,
+    "nota_reciente": 4.43,
+    "diferencia": -0.41,
+    "pct_negativo": 9.0,
+    "pct_respondidas": 0.3,
+    "horas_respuesta_mediana": null,
+    "resenas": 300,
+    "desde": "2026-12-07",
+    "hasta": "2026-12-08"
+   },
+   {
+    "app": "Mercado Libre",
+    "nota_historica": 4.83,
+    "calificaciones": 28759989,
+    "instalaciones": 552714886,
+    "nota_reciente": 4.42,
+    "diferencia": -0.41,
+    "pct_negativo": 11.7,
+    "pct_respondidas": 0.3,
+    "horas_respuesta_mediana": null,
+    "resenas": 300,
+    "desde": "2026-12-08",
+    "hasta": "2026-12-08"
+   },
+   {
+    "app": "Temu",
+    "nota_historica": 4.48,
+    "calificaciones": 13407866,
+    "instalaciones": 1235765956,
+    "nota_reciente": 3.97,
+    "diferencia": -0.51,
+    "pct_negativo": 21.3,
+    "pct_respondidas": 0.3,
+    "horas_respuesta_mediana": null,
+    "resenas": 300,
+    "desde": "2026-12-07",
+    "hasta": "2026-12-08"
+   },
+   {
+    "app": "Amazon",
+    "nota_historica": 4.08,
+    "calificaciones": 4802858,
+    "instalaciones": 1129988716,
+    "nota_reciente": 2.98,
+    "diferencia": -1.1,
+    "pct_negativo": 49.0,
+    "pct_respondidas": 0.0,
+    "horas_respuesta_mediana": null,
+    "resenas": 300,
+    "desde": "2026-12-01",
+    "hasta": "2026-12-08"
+   },
+   {
+    "app": "AliExpress",
+    "nota_historica": 4.35,
+    "calificaciones": 16281532,
+    "instalaciones": 900912860,
+    "nota_reciente": 2.32,
+    "diferencia": -2.03,
+    "pct_negativo": 64.7,
+    "pct_respondidas": 61.0,
+    "horas_respuesta_mediana": 39.5,
+    "resenas": 300,
+    "desde": "2026-11-22",
+    "hasta": "2026-12-08"
+   }
+  ],
+  "temas_queja": [
+   {
+    "app": "AliExpress",
+    "tema": "cuenta y app",
+    "resenas": 24,
+    "negativas": 194,
+    "pct": 12.4
+   },
+   {
+    "app": "AliExpress",
+    "tema": "producto y calidad",
+    "resenas": 9,
+    "negativas": 194,
+    "pct": 4.6
+   },
+   {
+    "app": "AliExpress",
+    "tema": "cobros y pagos",
+    "resenas": 52,
+    "negativas": 194,
+    "pct": 26.8
+   },
+   {
+    "app": "AliExpress",
+    "tema": "envío y entrega",
+    "resenas": 78,
+    "negativas": 194,
+    "pct": 40.2
+   },
+   {
+    "app": "AliExpress",
+    "tema": "reembolso y devolución",
+    "resenas": 46,
+    "negativas": 194,
+    "pct": 23.7
+   },
+   {
+    "app": "AliExpress",
+    "tema": "atención al cliente",
+    "resenas": 33,
+    "negativas": 194,
+    "pct": 17.0
+   },
+   {
+    "app": "Amazon",
+    "tema": "cuenta y app",
+    "resenas": 14,
+    "negativas": 147,
+    "pct": 9.5
+   },
+   {
+    "app": "Amazon",
+    "tema": "producto y calidad",
+    "resenas": 6,
+    "negativas": 147,
+    "pct": 4.1
+   },
+   {
+    "app": "Amazon",
+    "tema": "atención al cliente",
+    "resenas": 21,
+    "negativas": 147,
+    "pct": 14.3
+   },
+   {
+    "app": "Amazon",
+    "tema": "reembolso y devolución",
+    "resenas": 21,
+    "negativas": 147,
+    "pct": 14.3
+   },
+   {
+    "app": "Amazon",
+    "tema": "envío y entrega",
+    "resenas": 78,
+    "negativas": 147,
+    "pct": 53.1
+   },
+   {
+    "app": "Amazon",
+    "tema": "cobros y pagos",
+    "resenas": 22,
+    "negativas": 147,
+    "pct": 15.0
+   },
+   {
+    "app": "Mercado Libre",
+    "tema": "producto y calidad",
+    "resenas": 2,
+    "negativas": 35,
+    "pct": 5.7
+   },
+   {
+    "app": "Mercado Libre",
+    "tema": "cobros y pagos",
+    "resenas": 3,
+    "negativas": 35,
+    "pct": 8.6
+   },
+   {
+    "app": "Mercado Libre",
+    "tema": "cuenta y app",
+    "resenas": 3,
+    "negativas": 35,
+    "pct": 8.6
+   },
+   {
+    "app": "Mercado Libre",
+    "tema": "envío y entrega",
+    "resenas": 11,
+    "negativas": 35,
+    "pct": 31.4
+   },
+   {
+    "app": "Mercado Libre",
+    "tema": "atención al cliente",
+    "resenas": 5,
+    "negativas": 35,
+    "pct": 14.3
+   },
+   {
+    "app": "Mercado Libre",
+    "tema": "reembolso y devolución",
+    "resenas": 3,
+    "negativas": 35,
+    "pct": 8.6
+   },
+   {
+    "app": "Shein",
+    "tema": "envío y entrega",
+    "resenas": 15,
+    "negativas": 27,
+    "pct": 55.6
+   },
+   {
+    "app": "Shein",
+    "tema": "atención al cliente",
+    "resenas": 2,
+    "negativas": 27,
+    "pct": 7.4
+   },
+   {
+    "app": "Shein",
+    "tema": "producto y calidad",
+    "resenas": 2,
+    "negativas": 27,
+    "pct": 7.4
+   },
+   {
+    "app": "Shein",
+    "tema": "cobros y pagos",
+    "resenas": 3,
+    "negativas": 27,
+    "pct": 11.1
+   },
+   {
+    "app": "Shein",
+    "tema": "reembolso y devolución",
+    "resenas": 5,
+    "negativas": 27,
+    "pct": 18.5
+   },
+   {
+    "app": "Temu",
+    "tema": "reembolso y devolución",
+    "resenas": 6,
+    "negativas": 64,
+    "pct": 9.4
+   },
+   {
+    "app": "Temu",
+    "tema": "cobros y pagos",
+    "resenas": 12,
+    "negativas": 64,
+    "pct": 18.8
+   },
+   {
+    "app": "Temu",
+    "tema": "cuenta y app",
+    "resenas": 5,
+    "negativas": 64,
+    "pct": 7.8
+   },
+   {
+    "app": "Temu",
+    "tema": "atención al cliente",
+    "resenas": 3,
+    "negativas": 64,
+    "pct": 4.7
+   },
+   {
+    "app": "Temu",
+    "tema": "envío y entrega",
+    "resenas": 15,
+    "negativas": 64,
+    "pct": 23.4
+   },
+   {
+    "app": "Temu",
+    "tema": "producto y calidad",
+    "resenas": 7,
+    "negativas": 64,
+    "pct": 10.9
+   }
+  ],
+  "evolucion_semanal": [
+   {
+    "semana": "2026-11-16",
+    "app": "AliExpress",
+    "nota": 3.67,
+    "resenas": 3
+   },
+   {
+    "semana": "2026-11-23",
+    "app": "AliExpress",
+    "nota": 2.42,
+    "resenas": 120
+   },
+   {
+    "semana": "2026-11-30",
+    "app": "AliExpress",
+    "nota": 2.15,
+    "resenas": 135
+   },
+   {
+    "semana": "2026-11-30",
+    "app": "Amazon",
+    "nota": 2.86,
+    "resenas": 231
+   },
+   {
+    "semana": "2026-12-07",
+    "app": "AliExpress",
+    "nota": 2.45,
+    "resenas": 42
+   },
+   {
+    "semana": "2026-12-07",
+    "app": "Amazon",
+    "nota": 3.38,
+    "resenas": 69
+   },
+   {
+    "semana": "2026-12-07",
+    "app": "Mercado Libre",
+    "nota": 4.42,
+    "resenas": 300
+   },
+   {
+    "semana": "2026-12-07",
+    "app": "Shein",
+    "nota": 4.43,
+    "resenas": 300
+   },
+   {
+    "semana": "2026-12-07",
+    "app": "Temu",
+    "nota": 3.97,
+    "resenas": 300
+   }
+  ]
+ }
+}

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Con quién promocionar y dónde vender</title>
+  <meta name="description" content="Qué youtuber elegir para promocionar un producto y en qué marketplace venderlo, con datos públicos reales de YouTube y Google Play en Argentina." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="¿Con qué youtuber promocionar un producto y en qué marketplace venderlo?" />
+  <meta property="og:description" content="Análisis con datos públicos reales de YouTube y Google Play en Argentina. Proyecto personal de portfolio." />
+  <meta property="og:url" content="https://wandaarriola.github.io/dataprocess/" />
+  <meta property="og:image" content="https://wandaarriola.github.io/dataprocess/preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --bg: #f6f6f4; --card: #ffffff; --text: #1d2125; --muted: #61676f; --border: #e2e2de; --soft: #efefeb;
+      --accent: #2f6fde; --accent-soft: #e8effc; --good: #1d8556; --bad: #c43d35; --heat: 196, 61, 53; --bar: #c9ccd1;
+      --decision: #fff7e6; --decision-border: #e0a526;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #141619; --card: #1d2024; --text: #e8eaed; --muted: #9ca2a9; --border: #2e3237; --soft: #25292e;
+        --accent: #6c9cf0; --accent-soft: #1f2b40; --good: #4cc38a; --bad: #f07167; --heat: 240, 113, 103; --bar: #4a4f57;
+        --decision: #2b2618; --decision-border: #c9942a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text);
+           font: 15px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 1040px; margin: 0 auto; padding: 36px 16px 72px; overflow-wrap: anywhere; }
+    h1 { font-size: clamp(24px, 4vw, 32px); line-height: 1.2; margin: 0 0 10px; }
+    h2 { font-size: 21px; margin: 0 0 6px; }
+    h3 { font-size: 16px; margin: 0 0 10px; }
+    p { margin: 0 0 10px; }
+    a { color: var(--accent); }
+    .muted { color: var(--muted); }
+    .small { font-size: 13px; }
+    .lead { font-size: 16px; max-width: 780px; }
+    section { margin-top: 44px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin-top: 14px; }
+
+    .resumen { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 14px; }
+    @media (max-width: 800px) { .resumen { grid-template-columns: 1fr; } }
+    .resumen > * { min-width: 0; }
+    .hallazgo { background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--accent);
+                border-radius: 10px; padding: 16px 18px; }
+    .hallazgo .titulo { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin-bottom: 4px; }
+    .hallazgo p { margin: 0; }
+
+    .decision { background: var(--decision); border-left: 4px solid var(--decision-border); border-radius: 10px;
+                padding: 14px 18px; margin-top: 14px; }
+    .decision .titulo { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; font-weight: 700; margin-bottom: 6px; }
+    .decision p:last-child, .decision ul:last-child { margin-bottom: 0; }
+
+    .pesos { display: flex; height: 30px; border-radius: 6px; overflow: hidden; margin: 10px 0 6px; font-size: 13px; font-weight: 600; color: #fff; }
+    .pesos div { display: flex; align-items: center; justify-content: center; white-space: nowrap; overflow: hidden; padding: 0 6px; }
+
+    .pills { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
+    .pills button { font: inherit; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--border);
+                    background: var(--card); color: var(--text); cursor: pointer; }
+    .pills button[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+    .recomendado { background: var(--accent-soft); border-radius: 8px; padding: 12px 14px; margin-bottom: 10px; }
+    .porque { margin: 0 0 14px; }
+    .tabla { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { padding: 8px 10px; text-align: right; border-bottom: 1px solid var(--border); white-space: nowrap; overflow-wrap: normal; }
+    th:first-child, td:first-child { text-align: left; }
+    th { color: var(--muted); font-weight: 600; font-size: 12.5px; vertical-align: bottom; white-space: normal; }
+    tr.gris td { color: var(--muted); }
+    td a { color: inherit; }
+    .pos { color: var(--good); } .neg { color: var(--bad); }
+    .nota { font-size: 13px; color: var(--muted); margin-top: 10px; margin-bottom: 0; }
+    .aviso { background: var(--soft); border-radius: 10px; padding: 16px 18px; margin-top: 14px; }
+    ul { padding-left: 20px; margin: 0; } li { margin-bottom: 6px; } li:last-child { margin-bottom: 0; }
+    footer { margin-top: 48px; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+<main>
+  <h1>¿Con qué youtuber promocionar un producto y en qué marketplace venderlo?</h1>
+  <p class="lead muted">Una marca quiere lanzar tres productos en Argentina: una notebook gamer, una cafetera eléctrica y un protector solar.
+    Este reporte usa datos públicos reales de YouTube y Google Play para decidir <b>con quién promocionarlos</b> y <b>en qué marketplace venderlos</b>.</p>
+  <p class="small muted" id="meta"></p>
+
+  <section style="margin-top:28px">
+    <h2>Resumen</h2>
+    <div class="resumen" id="resumen"></div>
+  </section>
+
+  <!-- ============================== YOUTUBERS ============================== -->
+  <section>
+    <h2>1. ¿Con qué youtuber promocionar cada producto?</h2>
+    <p class="muted">Se compararon canales argentinos que publicaron videos sobre cada producto en el último año.</p>
+
+    <div class="decision">
+      <div class="titulo">Criterio de decisión</div>
+      <p>Para una marca no alcanza con que mucha gente vea el video: importa que la audiencia se involucre y que hable bien del contenido.
+        Por eso <b>la cantidad de suscriptores no se usa para decidir</b>: muestra el tamaño histórico del canal, no cuánta gente lo mira hoy ni qué opina.
+        Cada canal recibe un puntaje de 0 a 100, comparado con los demás canales del mismo producto:</p>
+      <div class="pesos" aria-label="Peso de cada criterio en el puntaje">
+        <div style="width:40%;background:#7d8590">Alcance 40%</div>
+        <div style="width:30%;background:#2f6fde">Interacción 30%</div>
+        <div style="width:30%;background:#1d8556">Opinión 30%</div>
+      </div>
+      <p class="small"><b>Alcance:</b> vistas típicas de sus últimos videos. <b>Interacción:</b> qué proporción de quienes ven deja un like o un comentario.
+        <b>Opinión:</b> qué tan positivos son los comentarios de su audiencia. En conjunto, <b>el 60% del puntaje mide la calidad de la audiencia y el 40% su tamaño</b>.</p>
+    </div>
+
+    <div class="pills" id="pills" role="tablist" aria-label="Producto"></div>
+    <div class="card">
+      <div class="recomendado" id="recomendado"></div>
+      <p class="porque" id="porque"></p>
+      <div id="scoreWrap" style="position:relative"><canvas id="chartScore" aria-label="Puntaje por canal"></canvas></div>
+      <p class="nota">El puntaje es relativo al grupo: 100 sería el mejor de los canales del producto en los tres criterios y 0, el último en los tres.</p>
+    </div>
+    <div class="card tabla">
+      <table id="tablaYoutubers"></table>
+      <p class="nota" id="notaYoutubers"></p>
+    </div>
+  </section>
+
+  <!-- ============================== MARKETPLACES ============================== -->
+  <section>
+    <h2>2. ¿En qué marketplace venderlos?</h2>
+    <p class="muted">Se compararon las cinco apps de compras más usadas a partir de sus calificaciones y reseñas en Google Play.</p>
+
+    <div class="decision">
+      <div class="titulo">Criterio de decisión</div>
+      <p>La nota que muestra la tienda acumula años de calificaciones y cambia muy despacio. Para decidir dónde vender
+        <b>se prioriza la nota reciente y el % de reseñas negativas</b>, porque reflejan la experiencia que vive hoy un comprador.
+        Además, el texto de las reseñas negativas muestra <b>por qué</b> se queja la gente, que es lo que puede afectar a nuestro producto.</p>
+    </div>
+
+    <div class="card">
+      <h3>Nota histórica vs. nota reciente</h3>
+      <div style="position:relative;height:260px"><canvas id="chartNotas" aria-label="Nota histórica y reciente por marketplace"></canvas></div>
+      <p class="nota">Escala de 1 a 5 estrellas. Cuanto más baja la barra azul respecto de la gris, más empeoró la experiencia reciente.</p>
+    </div>
+    <div class="card tabla">
+      <table id="tablaMarketplaces"></table>
+      <p class="nota">Reseñas recientes: las más nuevas disponibles en cada corrida diaria. En las apps más usadas cubren pocos días; el historial se completa con el tiempo.</p>
+    </div>
+    <div class="card">
+      <h3>¿De qué se quejan los compradores?</h3>
+      <div class="tabla"><table id="tablaTemas"></table></div>
+      <p class="nota">% de las reseñas negativas (1 o 2 estrellas) que menciona cada tema. Una reseña puede mencionar varios temas.</p>
+      <div class="decision" id="decisionQuejas"></div>
+    </div>
+    <div class="card" id="cardSemanal" hidden>
+      <h3>Evolución semanal de la nota</h3>
+      <canvas id="chartSemanal" aria-label="Nota semanal por marketplace"></canvas>
+      <p class="nota">Promedio de estrellas por semana. Solo semanas con al menos 20 reseñas de la app.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Alcance de este análisis</h2>
+    <div class="aviso"><ul>
+      <li><b>No mide ventas.</b> Identifica la audiencia más adecuada y el marketplace mejor valorado, no cuánto se vendería.</li>
+      <li><b>No incluye edad ni género</b> de la audiencia: ninguna fuente pública lo informa.</li>
+      <li><b>La opinión de los comentarios la estima un modelo de lenguaje</b> y puede equivocarse con ironías; por eso se muestran también los porcentajes de positivos y negativos.</li>
+      <li><b>Algunas muestras son chicas:</b> cuando un producto tiene pocos canales con comentarios suficientes, la recomendación es orientativa.</li>
+      <li><b>Las reseñas de Google Play pueden incluir compradores de otros países</b> de habla hispana.</li>
+    </ul></div>
+  </section>
+
+  <footer id="pie"></footer>
+</main>
+
+<script>
+  const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const num = (n, d = 0) => n == null ? "—" : Number(n).toLocaleString("es-AR", { maximumFractionDigits: d, minimumFractionDigits: d });
+  const fecha = s => s ? new Date(s + "T12:00:00").toLocaleDateString("es-AR", { day: "numeric", month: "short" }) : "—";
+  const veces = (a, b) => { const r = a / Math.max(b, 1); return r >= 2 ? `${num(r)} veces más` : "más"; };
+  const PALETA = ["#2f6fde", "#e8833a", "#1d8556", "#9b59b6", "#c43d35"];
+
+  fetch("data.json").then(r => r.json()).then(d => {
+    Chart.defaults.color = css("--muted");
+    Chart.defaults.borderColor = css("--border");
+    Chart.defaults.font.family = getComputedStyle(document.body).fontFamily;
+
+    const yt = d.youtube, mp = d.marketplaces, p = d.parametros, cats = d.categorias, rep = mp.reputacion;
+    const minus = s => s.charAt(0).toLowerCase() + s.slice(1);
+
+    document.getElementById("meta").textContent =
+      `Actualizado: YouTube ${fecha(yt.actualizado)} · Google Play ${fecha(mp.actualizado)} · ` +
+      `${num(yt.comentarios_analizados)} comentarios y ${num(mp.resenas_totales)} reseñas analizadas`;
+
+    const porCat = Object.fromEntries(Object.keys(cats).map(c => [c, yt.ranking.filter(r => r.categoria === c)]));
+    const puntuados = c => porCat[c].filter(r => r.score != null);
+
+    // Canal más grande (por suscriptores) que NO es el recomendado: el caso que justifica el criterio.
+    const contraste = c => {
+      const lista = puntuados(c), top = lista[0];
+      if (!top) return null;
+      const grande = [...lista].sort((a, b) => (b.suscriptores ?? 0) - (a.suscriptores ?? 0))[0];
+      if (grande.canal_id === top.canal_id) return null;
+      return { top, grande, pos: lista.indexOf(grande) + 1 };
+    };
+    const explicarContraste = ({ top, grande, pos }) => {
+      const alcance = (grande.vistas_medianas ?? 0) > (top.vistas_medianas ?? 0)
+        ? ` y hasta tiene más vistas por video (${num(grande.vistas_medianas)} vs. ${num(top.vistas_medianas)})` : "";
+      const motivo = (grande.pct_negativo ?? 0) > (top.pct_negativo ?? 0)
+        ? `su audiencia opina peor: <b>${num(grande.pct_negativo)}% de comentarios negativos</b> contra ${num(top.pct_negativo)}% en ${esc(top.canal)}`
+        : `su audiencia interactúa menos: ${num(grande.engagement_pct, 1)}% contra ${num(top.engagement_pct, 1)}%`;
+      return `<b>${esc(grande.canal)}</b> tiene ${veces(grande.suscriptores, top.suscriptores)} suscriptores que ${esc(top.canal)}${alcance},
+              pero queda ${pos}.º porque ${motivo}. Para promocionar un producto conviene una audiencia que confíe en el creador antes que una más grande pero crítica.`;
+    };
+
+    // ---------- resumen (se calcula de los datos para que siga siendo cierto cuando se actualicen) ----------
+    const resumen = [];
+    resumen.push(["Recomendación: youtubers", Object.entries(cats).map(([c, m]) => {
+      const t = puntuados(c)[0];
+      return t ? `<b>${esc(m.producto)}</b>: ${esc(t.canal)}` : `<b>${esc(m.producto)}</b>: sin datos suficientes`;
+    }).join("<br>")]);
+
+    const casos = Object.keys(cats).map(c => ({ c, x: contraste(c) })).filter(o => o.x)
+      .sort((a, b) => (b.x.grande.suscriptores / b.x.top.suscriptores) - (a.x.grande.suscriptores / a.x.top.suscriptores));
+    if (casos.length) {
+      const { c, x } = casos[0];
+      resumen.push(["Más suscriptores no es mejor opción", `En ${minus(cats[c].producto)}, ${explicarContraste(x)}`]);
+    }
+
+    const mejores = rep.filter(r => rep[0].nota_reciente - r.nota_reciente < 0.05);
+    const caida = [...rep].sort((a, b) => a.diferencia - b.diferencia)[0];
+    const bajaron = rep.filter(r => r.diferencia < 0).length;
+    resumen.push(["Recomendación: marketplace",
+      `${mejores.map(r => `<b>${esc(r.app)}</b>`).join(" y ")} ${mejores.length > 1 ? "tienen" : "tiene"} la mejor experiencia reciente
+       (${mejores.map(r => `${num(r.nota_reciente, 2)} ★, ${num(r.pct_negativo)}% de reseñas negativas`).join("; ")}).
+       ${bajaron === rep.length ? `Los ${rep.length} marketplaces están hoy por debajo de su nota histórica; ` : ""}<b>${esc(caida.app)}</b> es el que más cayó (de ${num(caida.nota_historica, 2)} a ${num(caida.nota_reciente, 2)} ★).`]);
+
+    const temaTop = {};
+    rep.forEach(r => {
+      const t = mp.temas_queja.filter(x => x.app === r.app).sort((a, b) => b.pct - a.pct)[0];
+      if (t) temaTop[t.tema] = (temaTop[t.tema] || 0) + 1;
+    });
+    const [tema, nTema] = Object.entries(temaTop).sort((a, b) => b[1] - a[1])[0] || [];
+    if (tema) resumen.push(["Riesgo a cuidar",
+      `<b>${esc(tema.charAt(0).toUpperCase() + tema.slice(1))}</b> es la queja número uno en ${nTema} de los ${rep.length} marketplaces.
+       Al elegir dónde vender, la logística pesa tanto como la reputación.`]);
+
+    document.getElementById("resumen").innerHTML =
+      resumen.map(([t, txt]) => `<div class="hallazgo"><div class="titulo">${t}</div><p>${txt}</p></div>`).join("");
+
+    // ---------- 1. youtubers ----------
+    let chartScore;
+    const pills = document.getElementById("pills");
+    const mostrar = c => {
+      [...pills.children].forEach(b => b.setAttribute("aria-selected", b.dataset.cat === c));
+      const filas = porCat[c], con = puntuados(c), top = con[0], producto = minus(cats[c].producto);
+
+      document.getElementById("recomendado").innerHTML = top
+        ? `<b>Recomendación para ${esc(producto)}: ${esc(top.canal)}</b> — ${num(top.vistas_medianas)} vistas por video,
+           ${num(top.engagement_pct, 1)}% de interacción y ${num(top.pct_positivo)}% de comentarios positivos (puntaje ${num(top.score)}).`
+        : `No hay canales con comentarios suficientes para ${esc(producto)}.`;
+
+      const x = contraste(c);
+      let porque = x ? `<b>Por qué no el canal más grande:</b> ${explicarContraste(x)}`
+                     : top ? `${esc(top.canal)} es además el canal con más suscriptores del grupo que tiene comentarios suficientes.` : "";
+      if (con.length && con.length < 4)
+        porque += ` <span class="muted">Solo ${con.length} canales tienen comentarios suficientes para evaluarlos: tomar esta recomendación como orientativa.</span>`;
+      document.getElementById("porque").innerHTML = porque;
+
+      chartScore?.destroy();
+      document.getElementById("scoreWrap").style.height = `${Math.max(110, con.length * 40 + 30)}px`;
+      chartScore = new Chart(document.getElementById("chartScore"), {
+        type: "bar",
+        data: { labels: con.map(r => r.canal),
+                datasets: [{ data: con.map(r => r.score), borderRadius: 4,
+                             backgroundColor: con.map((_, i) => i === 0 ? css("--accent") : css("--bar")) }] },
+        options: { indexAxis: "y", maintainAspectRatio: false,
+                   plugins: { legend: { display: false }, tooltip: { callbacks: { label: t => `Puntaje ${t.raw}` } } },
+                   scales: { x: { min: 0, max: 100, title: { display: true, text: "Puntaje (0 a 100)" } }, y: { grid: { display: false } } } },
+      });
+
+      document.getElementById("tablaYoutubers").innerHTML =
+        `<tr><th>Canal</th><th>Suscriptores<br>(no puntúa)</th><th>Vistas por video</th><th>Interacción</th>
+             <th>Comentarios<br>positivos</th><th>Comentarios<br>negativos</th><th>Puntaje</th></tr>` +
+        filas.map(r => `<tr class="${r.score == null ? "gris" : ""}">
+          <td><a href="https://www.youtube.com/watch?v=${encodeURIComponent(r.video_id)}" target="_blank" rel="noopener" title="${esc(r.video_titulo)}">${esc(r.canal)}</a></td>
+          <td>${num(r.suscriptores)}</td><td>${num(r.vistas_medianas)}</td><td>${num(r.engagement_pct, 1)}%</td>
+          <td class="pos">${r.pct_positivo == null ? "—" : num(r.pct_positivo) + "%"}</td>
+          <td class="neg">${r.pct_negativo == null ? "—" : num(r.pct_negativo) + "%"}</td>
+          <td><b>${r.score == null ? "—" : num(r.score)}</b></td></tr>`).join("");
+      const sinScore = filas.length - con.length;
+      document.getElementById("notaYoutubers").innerHTML =
+        `Vistas por video: valor típico (mediana) de sus últimos ${p.videos_recientes} videos. Comentarios: hasta ${p.comentarios_por_canal} por canal. ` +
+        `El nombre del canal abre el video sobre el producto.` +
+        (sinScore ? ` En gris: canales con menos de ${p.min_comentarios} comentarios, sin opinión suficiente para puntuarlos.` : "");
+    };
+    Object.entries(cats).forEach(([c, m]) => {
+      const b = document.createElement("button");
+      b.textContent = m.producto; b.dataset.cat = c; b.setAttribute("role", "tab");
+      b.onclick = () => mostrar(c);
+      pills.appendChild(b);
+    });
+    // Abre en el producto que mejor ilustra el criterio (si hay un caso "más suscriptores, peor opinión").
+    mostrar(casos.length ? casos[0].c : Object.keys(cats)[0]);
+
+    // ---------- 2. marketplaces ----------
+    new Chart(document.getElementById("chartNotas"), {
+      type: "bar",
+      data: { labels: rep.map(r => r.app), datasets: [
+        { label: "Histórica (años de calificaciones)", data: rep.map(r => r.nota_historica), backgroundColor: css("--bar"), borderRadius: 4 },
+        { label: "Reciente", data: rep.map(r => r.nota_reciente), backgroundColor: css("--accent"), borderRadius: 4 },
+      ] },
+      options: { maintainAspectRatio: false, scales: { y: { min: 1, max: 5, ticks: { stepSize: 1 } }, x: { grid: { display: false } } } },
+    });
+
+    document.getElementById("tablaMarketplaces").innerHTML =
+      `<tr><th>Marketplace</th><th>Nota histórica</th><th>Nota reciente</th><th>Cambio</th><th>Reseñas<br>negativas</th>
+           <th>Reseñas recientes<br>analizadas</th><th>Período</th><th>Responde<br>reseñas</th></tr>` +
+      rep.map(r => `<tr><td><b>${esc(r.app)}</b></td><td>${num(r.nota_historica, 2)}</td>
+        <td><b>${num(r.nota_reciente, 2)}</b></td><td class="${r.diferencia < 0 ? "neg" : "pos"}">${r.diferencia > 0 ? "+" : ""}${num(r.diferencia, 2)}</td>
+        <td>${num(r.pct_negativo)}%</td><td>${num(r.resenas)}</td><td>${fecha(r.desde)} – ${fecha(r.hasta)}</td>
+        <td>${r.pct_respondidas >= 5 ? `${num(r.pct_respondidas)}% (en ~${num(r.horas_respuesta_mediana)} h)` : "No"}</td></tr>`).join("");
+
+    const temas = p.temas_queja.filter(t => mp.temas_queja.some(x => x.tema === t));
+    const max = Math.max(...mp.temas_queja.map(t => t.pct));
+    document.getElementById("tablaTemas").innerHTML =
+      `<tr><th></th>${rep.map(r => `<th>${esc(r.app)}</th>`).join("")}</tr>` +
+      temas.map(t => `<tr><td>${esc(t)}</td>${rep.map(r => {
+        const v = (mp.temas_queja.find(x => x.app === r.app && x.tema === t) || {}).pct;
+        return `<td style="background: rgba(${css("--heat")}, ${v ? (v / max) * 0.6 : 0})">${v ? num(v) + "%" : "—"}</td>`;
+      }).join("")}</tr>`).join("") +
+      `<tr><td class="muted">Reseñas negativas analizadas</td>${rep.map(r => `<td class="muted">${num((mp.temas_queja.find(x => x.app === r.app) || {}).negativas)}</td>`).join("")}</tr>`;
+
+    if (tema) {
+      const peor = mp.temas_queja.filter(x => x.tema === tema).sort((a, b) => b.pct - a.pct)[0];
+      // Solo se menciona si los que responden están en la mitad inferior de la nota reciente.
+      const responde = rep.filter((r, i) => r.pct_respondidas >= 5 && i >= rep.length / 2);
+      document.getElementById("decisionQuejas").innerHTML =
+        `<div class="titulo">Qué significa para la decisión</div>
+         <p>El problema más repetido no es la app sino <b>${esc(tema)}</b> (llega al ${num(peor.pct)}% de las quejas en ${esc(peor.app)}).
+         Si el producto se vende en un marketplace, conviene revisar sus opciones de envío antes de publicar.` +
+        (responde.length ? ` Responder reseñas no alcanza por sí solo: ${responde.map(r => esc(r.app)).join(", ")}
+         responde${responde.length > 1 ? "n" : ""} la mayoría y aun así ${responde.length > 1 ? "tienen" : "tiene"} de las notas recientes más bajas.` : "") + `</p>`;
+    } else {
+      document.getElementById("decisionQuejas").hidden = true;
+    }
+
+    // Evolución semanal: solo aparece cuando hay al menos 3 semanas comparables.
+    const semanas = [...new Set(mp.evolucion_semanal.map(x => x.semana))];
+    const utiles = semanas.filter(s => mp.evolucion_semanal.filter(x => x.semana === s && x.resenas >= 20).length >= 3);
+    if (utiles.length >= 3) {
+      document.getElementById("cardSemanal").hidden = false;
+      new Chart(document.getElementById("chartSemanal"), {
+        type: "line",
+        data: { labels: semanas.map(fecha), datasets: rep.map((r, i) => ({
+          label: r.app, borderColor: PALETA[i % PALETA.length], backgroundColor: PALETA[i % PALETA.length], tension: 0.3, spanGaps: true,
+          data: semanas.map(s => (mp.evolucion_semanal.find(x => x.semana === s && x.app === r.app && x.resenas >= 20) || {}).nota ?? null),
+        })) },
+        options: { scales: { y: { min: 1, max: 5 } } },
+      });
+    }
+
+    // Pie: link a la metodología cuando está publicado en GitHub Pages.
+    const gh = location.hostname.match(/^([^.]+)\.github\.io$/);
+    const repo = gh && (location.pathname.split("/").filter(Boolean)[0] || `${gh[1]}.github.io`);
+    document.getElementById("pie").innerHTML =
+      `Reporte generado automáticamente el ${fecha(d.generado)} con datos públicos de YouTube y Google Play. ` +
+      (gh ? `Metodología y código: <a href="https://github.com/${gh[1]}/${repo}">github.com/${gh[1]}/${repo}</a>.` : "Metodología y código en el README del repositorio.");
+  });
+</script>
+</body>
+</html>
