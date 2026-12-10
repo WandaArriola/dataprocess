@@ -77,4 +77,4 @@ Los parámetros (productos, búsquedas, marketplaces, temas de queja) están en 
 ---
 
 **Stack:** Python · pandas · SQL (DuckDB) · YouTube Data API · google-play-scraper · Hugging Face (RoBERTuito) ·
-GitHub Actions · GitHub Pages · Chart.js.
+GitHub Actions · GitHub Pages · Chart.js · Airflow (DAG opcional en `airflow/`).
