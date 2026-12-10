@@ -7,4 +7,3 @@ duckdb>=1.1
 torch
 transformers
 pysentimiento
-pytest>=8

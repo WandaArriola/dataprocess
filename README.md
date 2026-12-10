@@ -26,7 +26,7 @@ Google Play ──────┘   (Python)   (pandas + IA)   (SQL)
 | **Transform** | Limpio y quito duplicados, calculo alcance e interacción, clasifico el sentimiento de los comentarios con un modelo de lenguaje en español y detecto los temas de queja. | `pipeline/transform.py`, `pipeline/sentimiento.py` |
 | **Load** | Inserto en DuckDB sin duplicar y calculo los indicadores con SQL. Elegí DuckDB para agilizar el desarrollo del proyecto; en trabajos más grandes convendría una base con una infraestructura más robusta, como PostgreSQL, Oracle o SQL Server. | `pipeline/load.py` |
 | **Reporte** | Página estática que lee `docs/data.json`. Los textos de recomendación se generan a partir de los datos, así siguen siendo correctos cuando se actualizan. Para este análisis alcanzó con un dashboard estático en HTML; en una segunda versión, con más datos para analizar, sería recomendable una herramienta de visualización como Power BI, que permita interactuar con filtros. | `docs/index.html` |
-| **Orquestación** | GitHub Actions corre los tests, ejecuta el pipeline y guarda los datos actualizados. YouTube corre solo los lunes por el límite de su API. En una segunda versión, si crecen el volumen y el análisis de los datos, sería recomendable un orquestador como Airflow, que tiene herramientas muy útiles para controlar las ejecuciones. | `.github/workflows/pipeline-diario.yml` |
+| **Orquestación** | GitHub Actions ejecuta el pipeline y guarda los datos actualizados. YouTube corre solo los lunes por el límite de su API. En una segunda versión, si crecen el volumen y el análisis de los datos, sería recomendable un orquestador como Airflow, que tiene herramientas muy útiles para controlar las ejecuciones. | `.github/workflows/pipeline-diario.yml` |
 
 Los parámetros (productos, búsquedas, marketplaces, temas de queja) están en `pipeline/config.py`.
 
@@ -77,4 +77,4 @@ Los parámetros (productos, búsquedas, marketplaces, temas de queja) están en 
 ---
 
 **Stack:** Python · pandas · SQL (DuckDB) · YouTube Data API · google-play-scraper · Hugging Face (RoBERTuito) ·
-pytest · GitHub Actions · GitHub Pages · Chart.js · Airflow (DAG opcional en `airflow/`).
+GitHub Actions · GitHub Pages · Chart.js.
