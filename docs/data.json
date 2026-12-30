@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29",
+ "generado": "2026-12-30",
  "categorias": {
   "tecnologia": {
    "producto": "Notebook gamer",
@@ -38,8 +38,8 @@
  "tablas": {
   "yt_canales": 90,
   "yt_comentarios": 1223,
-  "resenas": 19925,
-  "apps_snapshot": 105
+  "resenas": 20884,
+  "apps_snapshot": 110
  },
  "youtube": {
   "actualizado": "2026-12-28",
@@ -393,290 +393,290 @@
   ]
  },
  "marketplaces": {
-  "actualizado": "2026-12-28",
-  "resenas_totales": 19925,
+  "actualizado": "2026-12-29",
+  "resenas_totales": 20884,
   "reputacion": [
    {
     "app": "Shein",
     "nota_historica": 4.84,
-    "calificaciones": 14137749,
-    "instalaciones": 1050479562,
+    "calificaciones": 14153038,
+    "instalaciones": 1050679599,
     "nota_reciente": 4.42,
     "diferencia": -0.42,
-    "pct_negativo": 10.3,
+    "pct_negativo": 10.4,
     "pct_respondidas": 0.0,
     "horas_respuesta_mediana": null,
-    "resenas": 5570,
+    "resenas": 5869,
     "desde": "2026-12-07",
-    "hasta": "2026-12-28"
+    "hasta": "2026-12-29"
    },
    {
     "app": "Mercado Libre",
     "nota_historica": 4.83,
-    "calificaciones": 29133531,
-    "instalaciones": 556183611,
+    "calificaciones": 29151552,
+    "instalaciones": 556353855,
     "nota_reciente": 4.38,
     "diferencia": -0.45,
     "pct_negativo": 13.1,
     "pct_respondidas": 0.0,
     "horas_respuesta_mediana": null,
-    "resenas": 6269,
+    "resenas": 6568,
     "desde": "2026-12-08",
-    "hasta": "2026-12-28"
+    "hasta": "2026-12-29"
    },
    {
     "app": "Temu",
     "nota_historica": 4.46,
-    "calificaciones": 13547718,
-    "instalaciones": 1248382242,
+    "calificaciones": 13555170,
+    "instalaciones": 1249000465,
     "nota_reciente": 4.07,
     "diferencia": -0.39,
     "pct_negativo": 19.9,
     "pct_respondidas": 0.2,
     "horas_respuesta_mediana": 27.0,
-    "resenas": 6231,
+    "resenas": 6530,
     "desde": "2026-12-07",
-    "hasta": "2026-12-28"
+    "hasta": "2026-12-29"
    },
    {
     "app": "Amazon",
     "nota_historica": 4.08,
-    "calificaciones": 4837811,
-    "instalaciones": 1135892830,
-    "nota_reciente": 2.94,
-    "diferencia": -1.14,
+    "calificaciones": 4839410,
+    "instalaciones": 1136192860,
+    "nota_reciente": 2.93,
+    "diferencia": -1.15,
     "pct_negativo": 50.0,
     "pct_respondidas": 0.0,
     "horas_respuesta_mediana": null,
-    "resenas": 1083,
+    "resenas": 1121,
     "desde": "2026-12-01",
-    "hasta": "2026-12-28"
+    "hasta": "2026-12-29"
    },
    {
     "app": "AliExpress",
     "nota_historica": 4.34,
-    "calificaciones": 16277675,
-    "instalaciones": 904491327,
+    "calificaciones": 16277383,
+    "instalaciones": 904655831,
     "nota_reciente": 2.48,
     "diferencia": -1.86,
-    "pct_negativo": 61.3,
-    "pct_respondidas": 36.3,
-    "horas_respuesta_mediana": 36.1,
-    "resenas": 675,
-    "desde": "2026-11-28",
-    "hasta": "2026-12-28"
+    "pct_negativo": 61.2,
+    "pct_respondidas": 35.7,
+    "horas_respuesta_mediana": 36.0,
+    "resenas": 689,
+    "desde": "2026-11-29",
+    "hasta": "2026-12-29"
    }
   ],
   "temas_queja": [
    {
     "app": "AliExpress",
     "tema": "reembolso y devolución",
-    "resenas": 93,
-    "negativas": 414,
-    "pct": 22.5
+    "resenas": 94,
+    "negativas": 422,
+    "pct": 22.3
    },
    {
     "app": "AliExpress",
     "tema": "cobros y pagos",
     "resenas": 104,
-    "negativas": 414,
-    "pct": 25.1
+    "negativas": 422,
+    "pct": 24.6
    },
    {
     "app": "AliExpress",
     "tema": "producto y calidad",
-    "resenas": 31,
-    "negativas": 414,
-    "pct": 7.5
+    "resenas": 32,
+    "negativas": 422,
+    "pct": 7.6
    },
    {
     "app": "AliExpress",
     "tema": "cuenta y app",
-    "resenas": 42,
-    "negativas": 414,
-    "pct": 10.1
+    "resenas": 43,
+    "negativas": 422,
+    "pct": 10.2
+   },
+   {
+    "app": "AliExpress",
+    "tema": "envío y entrega",
+    "resenas": 194,
+    "negativas": 422,
+    "pct": 46.0
    },
    {
     "app": "AliExpress",
     "tema": "atención al cliente",
-    "resenas": 74,
-    "negativas": 414,
-    "pct": 17.9
+    "resenas": 76,
+    "negativas": 422,
+    "pct": 18.0
    },
    {
-    "app": "AliExpress",
-    "tema": "envío y entrega",
-    "resenas": 187,
-    "negativas": 414,
-    "pct": 45.2
+    "app": "Amazon",
+    "tema": "atención al cliente",
+    "resenas": 98,
+    "negativas": 561,
+    "pct": 17.5
    },
    {
     "app": "Amazon",
     "tema": "envío y entrega",
-    "resenas": 261,
-    "negativas": 542,
-    "pct": 48.2
+    "resenas": 269,
+    "negativas": 561,
+    "pct": 48.0
+   },
+   {
+    "app": "Amazon",
+    "tema": "reembolso y devolución",
+    "resenas": 107,
+    "negativas": 561,
+    "pct": 19.1
    },
    {
     "app": "Amazon",
     "tema": "cuenta y app",
     "resenas": 66,
-    "negativas": 542,
-    "pct": 12.2
-   },
-   {
-    "app": "Amazon",
-    "tema": "reembolso y devolución",
-    "resenas": 105,
-    "negativas": 542,
-    "pct": 19.4
-   },
-   {
-    "app": "Amazon",
-    "tema": "atención al cliente",
-    "resenas": 96,
-    "negativas": 542,
-    "pct": 17.7
-   },
-   {
-    "app": "Amazon",
-    "tema": "cobros y pagos",
-    "resenas": 106,
-    "negativas": 542,
-    "pct": 19.6
+    "negativas": 561,
+    "pct": 11.8
    },
    {
     "app": "Amazon",
     "tema": "producto y calidad",
     "resenas": 19,
-    "negativas": 542,
-    "pct": 3.5
+    "negativas": 561,
+    "pct": 3.4
+   },
+   {
+    "app": "Amazon",
+    "tema": "cobros y pagos",
+    "resenas": 109,
+    "negativas": 561,
+    "pct": 19.4
+   },
+   {
+    "app": "Mercado Libre",
+    "tema": "producto y calidad",
+    "resenas": 33,
+    "negativas": 858,
+    "pct": 3.8
    },
    {
     "app": "Mercado Libre",
     "tema": "cobros y pagos",
-    "resenas": 129,
-    "negativas": 822,
-    "pct": 15.7
-   },
-   {
-    "app": "Mercado Libre",
-    "tema": "cuenta y app",
-    "resenas": 112,
-    "negativas": 822,
-    "pct": 13.6
-   },
-   {
-    "app": "Mercado Libre",
-    "tema": "producto y calidad",
-    "resenas": 32,
-    "negativas": 822,
-    "pct": 3.9
-   },
-   {
-    "app": "Mercado Libre",
-    "tema": "reembolso y devolución",
-    "resenas": 98,
-    "negativas": 822,
-    "pct": 11.9
-   },
-   {
-    "app": "Mercado Libre",
-    "tema": "atención al cliente",
-    "resenas": 86,
-    "negativas": 822,
-    "pct": 10.5
+    "resenas": 136,
+    "negativas": 858,
+    "pct": 15.9
    },
    {
     "app": "Mercado Libre",
     "tema": "envío y entrega",
-    "resenas": 314,
-    "negativas": 822,
-    "pct": 38.2
+    "resenas": 331,
+    "negativas": 858,
+    "pct": 38.6
    },
    {
-    "app": "Shein",
-    "tema": "envío y entrega",
-    "resenas": 272,
-    "negativas": 575,
-    "pct": 47.3
-   },
-   {
-    "app": "Shein",
+    "app": "Mercado Libre",
     "tema": "reembolso y devolución",
-    "resenas": 61,
-    "negativas": 575,
-    "pct": 10.6
+    "resenas": 100,
+    "negativas": 858,
+    "pct": 11.7
+   },
+   {
+    "app": "Mercado Libre",
+    "tema": "atención al cliente",
+    "resenas": 92,
+    "negativas": 858,
+    "pct": 10.7
+   },
+   {
+    "app": "Mercado Libre",
+    "tema": "cuenta y app",
+    "resenas": 114,
+    "negativas": 858,
+    "pct": 13.3
    },
    {
     "app": "Shein",
-    "tema": "atención al cliente",
-    "resenas": 52,
-    "negativas": 575,
-    "pct": 9.0
+    "tema": "cobros y pagos",
+    "resenas": 93,
+    "negativas": 611,
+    "pct": 15.2
    },
    {
     "app": "Shein",
     "tema": "producto y calidad",
-    "resenas": 66,
-    "negativas": 575,
-    "pct": 11.5
+    "resenas": 67,
+    "negativas": 611,
+    "pct": 11.0
    },
    {
     "app": "Shein",
     "tema": "cuenta y app",
-    "resenas": 27,
-    "negativas": 575,
+    "resenas": 29,
+    "negativas": 611,
     "pct": 4.7
    },
    {
     "app": "Shein",
+    "tema": "envío y entrega",
+    "resenas": 291,
+    "negativas": 611,
+    "pct": 47.6
+   },
+   {
+    "app": "Shein",
+    "tema": "atención al cliente",
+    "resenas": 56,
+    "negativas": 611,
+    "pct": 9.2
+   },
+   {
+    "app": "Shein",
+    "tema": "reembolso y devolución",
+    "resenas": 65,
+    "negativas": 611,
+    "pct": 10.6
+   },
+   {
+    "app": "Temu",
+    "tema": "atención al cliente",
+    "resenas": 73,
+    "negativas": 1297,
+    "pct": 5.6
+   },
+   {
+    "app": "Temu",
     "tema": "cobros y pagos",
-    "resenas": 87,
-    "negativas": 575,
-    "pct": 15.1
+    "resenas": 195,
+    "negativas": 1297,
+    "pct": 15.0
+   },
+   {
+    "app": "Temu",
+    "tema": "envío y entrega",
+    "resenas": 316,
+    "negativas": 1297,
+    "pct": 24.4
+   },
+   {
+    "app": "Temu",
+    "tema": "reembolso y devolución",
+    "resenas": 97,
+    "negativas": 1297,
+    "pct": 7.5
+   },
+   {
+    "app": "Temu",
+    "tema": "producto y calidad",
+    "resenas": 96,
+    "negativas": 1297,
+    "pct": 7.4
    },
    {
     "app": "Temu",
     "tema": "cuenta y app",
     "resenas": 60,
-    "negativas": 1242,
-    "pct": 4.8
-   },
-   {
-    "app": "Temu",
-    "tema": "cobros y pagos",
-    "resenas": 188,
-    "negativas": 1242,
-    "pct": 15.1
-   },
-   {
-    "app": "Temu",
-    "tema": "producto y calidad",
-    "resenas": 94,
-    "negativas": 1242,
-    "pct": 7.6
-   },
-   {
-    "app": "Temu",
-    "tema": "reembolso y devolución",
-    "resenas": 91,
-    "negativas": 1242,
-    "pct": 7.3
-   },
-   {
-    "app": "Temu",
-    "tema": "envío y entrega",
-    "resenas": 301,
-    "negativas": 1242,
-    "pct": 24.2
-   },
-   {
-    "app": "Temu",
-    "tema": "atención al cliente",
-    "resenas": 67,
-    "negativas": 1242,
-    "pct": 5.4
+    "negativas": 1297,
+    "pct": 4.6
    }
   ],
   "evolucion_semanal": [
@@ -797,32 +797,32 @@
    {
     "semana": "2026-12-28",
     "app": "AliExpress",
-    "nota": 2.93,
-    "resenas": 15
+    "nota": 2.74,
+    "resenas": 39
    },
    {
     "semana": "2026-12-28",
     "app": "Amazon",
-    "nota": 3.12,
-    "resenas": 17
+    "nota": 2.87,
+    "resenas": 55
    },
    {
     "semana": "2026-12-28",
     "app": "Mercado Libre",
-    "nota": 4.39,
-    "resenas": 241
+    "nota": 4.41,
+    "resenas": 540
    },
    {
     "semana": "2026-12-28",
     "app": "Shein",
-    "nota": 4.29,
-    "resenas": 132
+    "nota": 4.35,
+    "resenas": 431
    },
    {
     "semana": "2026-12-28",
     "app": "Temu",
-    "nota": 3.91,
-    "resenas": 244
+    "nota": 4.03,
+    "resenas": 543
    }
   ]
  }
